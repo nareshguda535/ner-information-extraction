@@ -1,0 +1,6 @@
+spacy>=3.7
+transformers>=4.40
+# spaCy also needs its model:  python -m spacy download en_core_web_sm
+# With neither installed, the fully implemented rule/regex fallback runs.
+# Set ENABLE_HF_NER=1 to prefer the Hugging Face NER model over the fallback
+# when spaCy is unavailable.

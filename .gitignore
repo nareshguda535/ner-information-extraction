@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Model caches (downloaded at runtime, never committed)
+.cache/
+
+*.log
+.DS_Store
